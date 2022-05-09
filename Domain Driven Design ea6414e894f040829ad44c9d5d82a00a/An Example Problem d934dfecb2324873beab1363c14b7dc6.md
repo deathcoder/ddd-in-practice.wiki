@@ -38,7 +38,7 @@ Our task is to model the Snack Machine so that it can sell snacks in exchange fo
 - Has 3 slot for snacks
 - Keep track of the number of available snacks
 - Keep track of the inserted money
-- Operates pennies, 10 cents, quarters, 1$, 5$ and 20$ dollar bills
+- Operates pennies, 10 cents, quarters, 1$, 5$ and 20$ dollar notes
 - Insert money into the Machine
 - Return the money back
 - Buy a snack and get back change
@@ -55,3 +55,5 @@ Our task is to model the work of an ATM, Here a User can withdraw some cash from
 
 - Keep track of available notes and coins
 - Allow money withdrawal
+
+[The First Bounded Context](An%20Example%20Problem%20d934dfecb2324873beab1363c14b7dc6/The%20First%20Bounded%20Context%2054653c7764864d11ada37c27542a2afe.md)
