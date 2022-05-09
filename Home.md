@@ -2,7 +2,7 @@
 
 Todos for these notes
 
-- nothing atm
+- [ ] fix images on github wiki
 
 Notes for the pluralsight’s DDD course
 
