@@ -2,7 +2,7 @@
 
 Todos for these notes
 
-- [ ]  Move the Low level and business logic sections outside as they are the same for both ATM and Snack Machines
+- nothing atm
 
 Notes for the pluralsight’s DDD course
 
